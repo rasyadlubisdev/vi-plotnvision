@@ -1,7 +1,7 @@
 # Plot and Vision Assignment
 
-Student ID (NRP): 50xxxxxxxx
-Full Name: Fulanah binti Fulan
+Student ID (NRP): 5054231010
+Full Name: Muhammad Rasyad Lubis
 
 ## Instructions
 
@@ -32,3 +32,5 @@ Happy visualizing!
 In 150–200 words, discuss how understanding human vision and perception can help AI engineers design better data visualizations and interfaces. Give at least one example from your own plots above.
 
 _Tulis refleksi Anda dalam bahasa Indonesia:_
+
+Pemahaman tentang human vision dan juga perception tentunya sangat krusial bagi saya, mahasiswa AI Engineering, dalam mendesain data secara visual dan membangun interface yang efektif. Sistem indra visual manusia memproses informasi melalui cara yang disebut pre attentive processing, hal tersebut membuat kita mampu mendeteksi perbedaan warna, ukuran, dan bentuk hanya dalam waktu yang sangat singkat. Dari task 1, high-contrast color palette memudahkan diferensiasi kategori secara instant dibanding warna yang soft. Task 2 menunjukkan pop-out effect di mana diamond ideal dengan warna oren-merch langsung teridentifikasi dengan cepat secara kognitif. Task 3 membuktikan bahwa spatial arrangement dalam heat map mengungkap patterns secara multi-dimensional yang tak terlihat jika hanya dalam tabel, di mana Gestalt principles seperti proximity dan similarity bekerja secara otomatis. Task 4 menunjukkan bagaimana interactivity seperti hover tooltips, zoom, dan filtering memanfaatkan detail-on-demand, memungkinkan user mengeksplorasi data sesuai curiosity mereka tanpa cognitive overload. Task 5 mengajarkan tentang ethical responsibility bahwa truncated y-axis dapat melebih-lebihkan perbedaan lalu akhirnya menyesatkan pelihat, karena otak manusia mempersepsikan bar height sebagai proportional magnitude.
